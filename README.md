@@ -106,7 +106,6 @@ The default voice is `pt_BR-faber-medium` (Brazilian Portuguese). To use another
 
 - `main.py`, a small HTTP server with an API key in front of **Piper 1.9**. It loads one voice once and synthesizes one text at a time.
 - `requirements.txt`, every Python package pinned.
-- `.squarecloud/.env`, the voice and the key variables.
 - `squarecloud.app`, the Square Cloud configuration file.
 
 ---
