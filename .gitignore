@@ -1,0 +1,5 @@
+# Downloaded on the first start
+voices/
+
+__pycache__/
+/.env
